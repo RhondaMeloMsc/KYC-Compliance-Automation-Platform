@@ -1,0 +1,3 @@
+SELECT Entity_ID, KYC_Status
+FROM KYC_Entity
+WHERE KYC_Status IN ('NON-COMPLIANT', 'REVIEW-DUE');

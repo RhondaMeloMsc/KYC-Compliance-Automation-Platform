@@ -1,0 +1,1 @@
+All status changes are logged to support regulatory audits.

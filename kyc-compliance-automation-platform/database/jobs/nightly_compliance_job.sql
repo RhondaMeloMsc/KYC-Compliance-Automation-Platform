@@ -1,0 +1,2 @@
+EXEC sp_Run_KYC_Compliance_Check;
+EXEC sp_Detect_Beneficial_Owner_Changes;
